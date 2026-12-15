@@ -1,8 +1,8 @@
 import { minutesOfDay } from './time'
 import type { Cigarette } from './types'
 
-/** Écart en dessous duquel deux pastilles se chevauchent sur le cadran. */
-const OVERLAP_MINUTES = 30
+/** Écart en dessous duquel deux cigarettes sont regroupées en une pastille. */
+const OVERLAP_MINUTES = 10
 
 export type PinGroup = {
   /** Identifiant de la première cigarette du groupe. */
