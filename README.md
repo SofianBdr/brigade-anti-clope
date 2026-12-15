@@ -45,7 +45,19 @@ Voir [AGENTS.md](AGENTS.md) : architecture modulaire, et on avance petit à peti
 
 ## Feuille de route
 
-1. Base du projet Expo ✅
-2. Le cœur : bouton « +1 », compteur du jour, historique sur 7 jours (données sur le téléphone)
-3. Widget d'écran d'accueil iOS + Android (nécessitera un « development build » au lieu d'Expo Go)
-4. Plus tard : statistiques, argent économisé, objectifs, partage entre proches
+On avance petit à petit : chaque étape est découpée en petits incréments, validés un par un dans Expo Go avant d'être envoyés sur GitHub.
+
+### Fait ✅
+- Base du projet Expo (iOS + Android, TypeScript, Expo Router, thème clair)
+- Consignes : architecture modulaire (`src/features/<nom>/`), aucune fonctionnalité sans demande
+- Nom de l'appli : « Taffe »
+- Compteur du jour (`daily-log`) : horloge 24 h avec une pastille par cigarette, pastilles regroupées sous 10 min d'écart, carte de détail sous l'horloge, boutons « +1 » et « +1 avec commentaire », données gardées sur le téléphone, jeu de démo en développement
+
+### À venir
+1. **Historique** : voir les jours précédents (par exemple les 7 derniers jours)
+2. **Corriger une erreur** : supprimer ou modifier une cigarette ajoutée par erreur
+3. **Widget d'écran d'accueil** iOS + Android, pour ajouter une cigarette sans ouvrir l'appli (nécessite un « development build » au lieu d'Expo Go)
+4. **Partager avec ses proches** : installer l'appli sur leur téléphone (build EAS), puis éventuellement partager ses progrès
+
+### Idées pour plus tard (rien n'est décidé)
+Statistiques, argent économisé, objectifs.
