@@ -29,11 +29,17 @@ npm run doctor      # diagnostic de la config Expo
 
 ```
 src/
-  app/        écrans (Expo Router : un fichier = un écran)
+  app/        écrans (Expo Router : un fichier = un écran), sans logique métier
+  features/   une fonctionnalité = un dossier autonome, ajoutable ou retirable
+  shared/     code partagé entre fonctionnalités
   theme/      couleurs de l'appli
 assets/images icônes et écran de démarrage
 app.json      configuration de l'appli (nom, icônes, identifiants iOS/Android)
 ```
+
+## Règles de développement
+
+Voir [AGENTS.md](AGENTS.md) : architecture modulaire, et on avance petit à petit, une fonctionnalité demandée à la fois.
 
 ## Feuille de route
 

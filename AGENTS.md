@@ -1,5 +1,21 @@
 This is an Expo/React Native mobile application. Prioritize mobile-first patterns, performance, and cross-platform compatibility.
 
+
+## Consignes du projet (prioritaires)
+
+### Avancer petit à petit, sans initiative
+- Ne développer **que** ce que Sofian demande explicitement. Aucune fonctionnalité, écran, réglage ou dépendance en plus « parce que ce serait utile ».
+- Une demande = un petit incrément. Si une idée semble utile, la proposer en une phrase, sans l'implémenter.
+
+### Architecture modulaire
+Chaque fonctionnalité doit pouvoir être ajoutée ou retirée facilement, sans toucher au reste du code.
+
+- Une fonctionnalité = un dossier autonome `src/features/<nom>/` qui contient tout ce qui lui est propre (composants, hooks, logique, stockage, types) et expose son API publique par `src/features/<nom>/index.ts`.
+- Le reste de l'appli n'importe une fonctionnalité **que** via son `index.ts`, jamais ses fichiers internes.
+- Une fonctionnalité n'importe pas les fichiers internes d'une autre. Le code partagé va dans `src/shared/` (composants, utilitaires) ou `src/theme/`.
+- Les écrans dans `src/app/` restent fins : ils assemblent des fonctionnalités, sans logique métier.
+- Retirer une fonctionnalité = supprimer son dossier et les quelques lignes qui l'importent. Si c'est plus compliqué, l'architecture est à revoir.
+
 ## Expo has changed — do not trust your training data
 
 Expo ships breaking changes every SDK release. APIs you remember are likely renamed, moved, or removed. Before writing any code that touches an Expo, EAS, or React Native API:
