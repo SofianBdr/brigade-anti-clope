@@ -1,4 +1,6 @@
-# Brigade anti-clope
+# Taffe
+
+*Anciennement « Brigade anti-clope » (le dépôt garde ce nom).*
 
 Appli mobile (iOS + Android) pour suivre sa consommation de cigarettes, facile à partager avec ses proches.
 Construite avec [Expo](https://expo.dev) (React Native + TypeScript) et Expo Router.

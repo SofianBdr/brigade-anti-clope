@@ -8,7 +8,7 @@ export default function HomeScreen() {
     <SafeAreaView style={styles.screen}>
       <View style={styles.header}>
         <Image source={require('@/assets/images/icon.png')} style={styles.logo} />
-        <Text style={styles.title}>Brigade anti-clope</Text>
+        <Text style={styles.title}>Taffe</Text>
       </View>
       <DailyLog />
     </SafeAreaView>
