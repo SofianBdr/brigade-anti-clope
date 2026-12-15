@@ -6,7 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "brigadeanticlope",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "light",
     "platforms": ["ios", "android"],
     "ios": {
       "bundleIdentifier": "fr.brigadeanticlope.app",

@@ -30,7 +30,7 @@ npm run doctor      # diagnostic de la config Expo
 ```
 src/
   app/        écrans (Expo Router : un fichier = un écran)
-  theme/      couleurs et thème clair/sombre
+  theme/      couleurs de l'appli
 assets/images icônes et écran de démarrage
 app.json      configuration de l'appli (nom, icônes, identifiants iOS/Android)
 ```
