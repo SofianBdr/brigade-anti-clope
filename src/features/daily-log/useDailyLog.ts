@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AppState } from 'react-native'
+import { buildDemoDay, DEMO_DATA_ENABLED } from './demo'
 import { loadCigarettes, saveCigarettes } from './storage'
 import { isSameDay } from './time'
 import type { Cigarette } from './types'
@@ -36,7 +37,8 @@ export function useDailyLog() {
   }
 
   const loaded = referenceTime !== null
-  const today = loaded ? cigarettes.filter((c) => isSameDay(c.timestamp, referenceTime)) : []
+  const shown = loaded && DEMO_DATA_ENABLED ? [...buildDemoDay(referenceTime), ...cigarettes] : cigarettes
+  const today = loaded ? shown.filter((c) => isSameDay(c.timestamp, referenceTime)) : []
 
   return { loaded, today, addCigarette }
 }
